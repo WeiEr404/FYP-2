@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "651971859379",
+    "project_id": "fyp-travel-3271b",
+    "storage_bucket": "fyp-travel-3271b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651971859379:android:fd3710139be1dd9b3231c6",
+        "android_client_info": {
+          "package_name": "com.example.fyp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa0PS3v79Xj3x8ln_YKpeIKhRA5Ow-UAs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
